@@ -1,0 +1,107 @@
+2026-04-22 15:10:48,459 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859848.452268,"track_ids":[1],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:10:53,628 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859853.6289482,"track_ids":[1],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:10:58,640 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859858.6409433,"track_ids":[1],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:11:03,647 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859863.6479785,"track_ids":[1],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:11:08,762 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859868.7624521,"track_ids":[1],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:11:13,894 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859873.8942702,"track_ids":[1],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:11:18,936 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859878.9365168,"track_ids":[1],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:11:24,076 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859884.0768726,"track_ids":[1],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:13:03,180 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859983.1800075,"track_ids":[47],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:13:12,054 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859992.0542727,"track_ids":[47],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:13:17,212 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776859997.2108877,"track_ids":[47],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:13:22,258 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860002.2580163,"track_ids":[47],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:13:27,342 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860007.3429384,"track_ids":[47],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:13:32,550 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860012.5509963,"track_ids":[47],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:13:37,724 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860017.724757,"track_ids":[47],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:13:42,872 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860022.8722198,"track_ids":[47],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:13:57,168 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860037.168797,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:02,174 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860042.1741993,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:07,260 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860047.2606688,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:12,316 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860052.3149898,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:17,494 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860057.493862,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:22,594 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860062.5946603,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:28,070 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860068.0703127,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:33,159 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860073.1591551,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:38,240 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860078.2406917,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:43,417 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860083.4167502,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:48,708 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860088.708415,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:53,886 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860093.884599,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:14:58,981 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860098.9810843,"track_ids":[56],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 15:15:39,775 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776860139.775847,"track_ids":[66],"details":"Subject exceeded time threshold in frame."}
+2026-04-22 16:31:09,734 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864669.725137,"track_ids":[1],"details":null}
+2026-04-22 16:31:12,855 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864672.8554957,"track_ids":[1],"details":null}
+2026-04-22 16:31:13,025 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776864673.0251126,"track_ids":[1],"details":null}
+2026-04-22 16:31:20,620 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776864680.6209903,"track_ids":[1],"details":null}
+2026-04-22 16:31:23,178 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864683.178935,"track_ids":[1],"details":null}
+2026-04-22 16:31:25,654 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776864685.6540034,"track_ids":[1],"details":null}
+2026-04-22 16:31:26,295 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864686.2953389,"track_ids":[1],"details":null}
+2026-04-22 16:31:29,328 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864689.3285394,"track_ids":[1],"details":null}
+2026-04-22 16:31:30,724 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776864690.724559,"track_ids":[1],"details":null}
+2026-04-22 16:31:32,663 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864692.6626418,"track_ids":[1],"details":null}
+2026-04-22 16:31:35,668 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864695.6678076,"track_ids":[1],"details":null}
+2026-04-22 16:31:35,895 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776864695.895768,"track_ids":[1],"details":null}
+2026-04-22 16:31:38,846 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864698.8467984,"track_ids":[1],"details":null}
+2026-04-22 16:31:41,003 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776864701.003525,"track_ids":[1],"details":null}
+2026-04-22 16:31:42,012 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864702.0129588,"track_ids":[1],"details":null}
+2026-04-22 16:31:45,057 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864705.057762,"track_ids":[1],"details":null}
+2026-04-22 16:31:46,211 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776864706.211596,"track_ids":[1],"details":null}
+2026-04-22 16:31:48,273 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864708.2739635,"track_ids":[1],"details":null}
+2026-04-22 16:31:51,438 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776864711.438021,"track_ids":[1],"details":null}
+2026-04-22 16:31:51,439 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864711.438021,"track_ids":[1],"details":null}
+2026-04-22 16:31:54,471 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864714.471274,"track_ids":[1],"details":null}
+2026-04-22 16:31:57,576 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864717.5760355,"track_ids":[1],"details":null}
+2026-04-22 16:31:59,475 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776864719.4757676,"track_ids":[1],"details":null}
+2026-04-22 16:32:00,683 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776864720.6830406,"track_ids":[1],"details":null}
+2026-04-22 16:42:48,618 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776865368.612837,"track_ids":[1],"details":null}
+2026-04-22 16:42:53,783 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776865373.7839177,"track_ids":[1],"details":null}
+2026-04-22 16:42:58,818 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776865378.8184748,"track_ids":[1],"details":null}
+2026-04-22 16:43:04,030 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776865384.0304308,"track_ids":[1],"details":null}
+2026-04-22 16:43:09,217 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776865389.2171726,"track_ids":[1],"details":null}
+2026-04-22 16:57:23,564 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776866243.558705,"track_ids":[1],"details":null}
+2026-04-22 16:57:27,921 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866247.921803,"track_ids":[1],"details":null}
+2026-04-22 16:57:32,147 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776866252.1466773,"track_ids":[1],"details":null}
+2026-04-22 16:57:33,104 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866253.1044586,"track_ids":[1],"details":null}
+2026-04-22 16:57:36,503 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776866256.503525,"track_ids":[1],"details":null}
+2026-04-22 16:57:38,254 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866258.2546089,"track_ids":[1],"details":null}
+2026-04-22 16:57:43,354 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866263.3545654,"track_ids":[1],"details":null}
+2026-04-22 16:57:45,171 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776866265.1715164,"track_ids":[3],"details":null}
+2026-04-22 16:57:48,518 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866268.5185745,"track_ids":[1],"details":null}
+2026-04-22 17:04:19,997 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866659.9904537,"track_ids":[3],"details":null}
+2026-04-22 17:04:22,280 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776866662.2800436,"track_ids":[5],"details":null}
+2026-04-22 17:04:33,981 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866673.9815981,"track_ids":[5],"details":null}
+2026-04-22 17:04:39,571 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866679.5705884,"track_ids":[5],"details":null}
+2026-04-22 17:04:44,681 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866684.6816332,"track_ids":[5],"details":null}
+2026-04-22 17:04:49,821 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866689.8216045,"track_ids":[5],"details":null}
+2026-04-22 17:04:54,917 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866694.917356,"track_ids":[5],"details":null}
+2026-04-22 17:05:00,031 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776866700.0310476,"track_ids":[5],"details":null}
+2026-04-22 17:25:23,980 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776867923.9735336,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-22 17:25:29,002 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776867929.0028617,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-22 17:25:34,142 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776867934.1429834,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-22 17:25:39,429 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776867939.4290478,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-22 17:25:47,587 - INFO - {"event_type":"intrusion","source":"vision","confidence":0.99,"timestamp":1776867947.5861332,"track_ids":[2],"details":null}
+2026-04-22 17:25:49,531 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776867949.5310128,"track_ids":[2],"details":null}
+2026-04-23 08:36:49,367 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776922609.3589556,"track_ids":[1],"details":"Anomaly triggered: spoof_warning"}
+2026-04-23 08:36:54,423 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776922614.4225042,"track_ids":[1],"details":null}
+2026-04-23 08:36:59,468 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776922619.4685912,"track_ids":[1],"details":null}
+2026-04-23 08:37:04,696 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776922624.6966484,"track_ids":[1],"details":null}
+2026-04-23 08:37:09,807 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776922629.80786,"track_ids":[1],"details":null}
+2026-04-23 08:37:14,899 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776922634.899336,"track_ids":[1],"details":null}
+2026-04-23 08:37:19,900 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776922639.9003394,"track_ids":[1],"details":null}
+2026-04-23 08:37:24,974 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776922644.9746392,"track_ids":[1],"details":null}
+2026-04-23 08:37:30,011 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776922650.0116668,"track_ids":[1],"details":null}
+2026-04-23 09:12:42,357 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776924762.3524458,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-23 09:13:59,781 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776924839.7760575,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-23 09:14:05,169 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776924845.1663465,"track_ids":[1],"details":null}
+2026-04-23 09:14:12,485 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776924852.4851606,"track_ids":[],"details":"Anomaly triggered: jammer_warning"}
+2026-04-23 09:14:18,423 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776924858.423407,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-23 09:27:45,527 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776925665.51468,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-23 09:27:53,801 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776925673.801283,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-23 09:28:14,681 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776925694.6812072,"track_ids":[],"details":"Anomaly triggered: jammer_warning"}
+2026-04-23 09:28:22,836 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776925702.8368852,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-23 09:28:39,187 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776925719.1871963,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-23 09:28:44,303 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776925724.3037257,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-23 09:28:49,474 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776925729.474013,"track_ids":[],"details":"Anomaly triggered: hidden_warning"}
+2026-04-23 09:28:55,508 - INFO - {"event_type":"fusion_anomaly","source":"fusion_engine","confidence":0.85,"timestamp":1776925735.5080376,"track_ids":[1],"details":"Anomaly triggered: jammer_warning"}
+2026-04-23 09:28:56,814 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776925736.813817,"track_ids":[1],"details":null}
+2026-04-23 09:29:01,821 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776925741.821819,"track_ids":[1],"details":null}
+2026-04-23 09:29:06,977 - INFO - {"event_type":"loitering","source":"vision","confidence":0.95,"timestamp":1776925746.9682274,"track_ids":[1],"details":null}
